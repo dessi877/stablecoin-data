@@ -19,6 +19,7 @@ jobs:
       - name: Refresh data from DefiLlama
         run: python scripts/update.py
       - name: Commit changes
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -28,4 +29,12 @@ jobs:
           else
             git commit -m "Monthly data update: $(date -u +%Y-%m-%d)"
             git push
+            echo "changed=1" >> "$GITHUB_OUTPUT"
           fi
+      - name: Publish a monthly release (archived with a DOI if Zenodo is connected)
+        if: steps.commit.outputs.changed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v$(date -u +%Y.%m)"
+          gh release create "$TAG" --title "Stablecoin data $(date -u +'%B %Y')" --notes "Monthly snapshot built from DefiLlama on $(date -u +%Y-%m-%d). License: CC BY 4.0. Report: https://chainhandbook.com/data/stablecoins/" || echo "Release $TAG already exists"
