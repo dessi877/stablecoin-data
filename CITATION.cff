@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit DefiLlama as the source of the underlying figures."
+title: "Stablecoin Market Data (monthly, from DefiLlama)"
+type: dataset
+authors:
+  - name: "ChainHandbook Editorial Team"
+    website: "https://chainhandbook.com"
+license: CC-BY-4.0
+url: "https://chainhandbook.com/data/stablecoins/"
+repository-code: "https://github.com/dessi877/stablecoin-data"
+keywords:
+  - stablecoins
+  - cryptocurrency
+  - market data
