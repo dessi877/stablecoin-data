@@ -1,0 +1,12 @@
+{
+  "title": "Stablecoin Market Data (monthly, from DefiLlama)",
+  "upload_type": "dataset",
+  "description": "<p>Monthly snapshot of the stablecoin market: total USD stablecoin supply, the largest stablecoins with their backing mechanism and share, supply by blockchain, and 12+ months of total-supply history. Built automatically on the first day of each month from DefiLlama's public stablecoin API by a GitHub Actions workflow. Companion report: <a href=\"https://chainhandbook.com/data/stablecoins/\">https://chainhandbook.com/data/stablecoins/</a></p>",
+  "creators": [{ "name": "ChainHandbook Editorial Team" }],
+  "license": "cc-by-4.0",
+  "keywords": ["stablecoins", "cryptocurrency", "USDT", "USDC", "DeFi", "market data", "DefiLlama"],
+  "related_identifiers": [
+    { "identifier": "https://chainhandbook.com/data/stablecoins/", "relation": "isDocumentedBy", "resource_type": "publication-other" },
+    { "identifier": "https://defillama.com/stablecoins", "relation": "isDerivedFrom", "resource_type": "dataset" }
+  ]
+}
