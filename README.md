@@ -3,17 +3,17 @@
 Open data on US-dollar stablecoins: total supply, the 20 largest coins and supply by blockchain.
 Compiled by [ChainHandbook](https://chainhandbook.com/data/stablecoins/) from the public [DefiLlama stablecoins API](https://defillama.com/stablecoins).
 
-**Data as of:** 2026-12-10 · refreshed automatically on the 1st of every month.
+**Data as of:** 2027-01-01 · refreshed automatically on the 1st of every month.
 
 > For charts, key findings and the daily-refreshed figures, see the live report:
 > **https://chainhandbook.com/data/stablecoins/**
 
-## Key figures (2026-12-10)
+## Key figures (2027-01-01)
 
-- Total US-dollar stablecoin supply: **$280.7 billion**
-- Tether (USDT): $172.2 billion (61.3% of the market)
-- USD Coin (USDC): $69.6 billion (24.8% of the market)
-- Largest blockchain by stablecoin supply: Ethereum ($128.4 billion)
+- Total US-dollar stablecoin supply: **$278.1 billion**
+- Tether (USDT): $169.1 billion (60.8% of the market)
+- USD Coin (USDC): $68.8 billion (24.7% of the market)
+- Largest blockchain by stablecoin supply: Ethereum ($130.4 billion)
 
 ## Files
 
@@ -21,7 +21,7 @@ Compiled by [ChainHandbook](https://chainhandbook.com/data/stablecoins/) from th
 |---|---|
 | `data/top_stablecoins.csv` | The 20 largest US-dollar stablecoins: supply, market share, supply 7 and 30 days earlier, price, backing type, number of chains |
 | `data/supply_by_chain.csv` | Stablecoin supply on each blockchain above $50 million |
-| `data/total_supply_monthly.csv` | Month-end total supply since 2023-12-31 |
+| `data/total_supply_monthly.csv` | Month-end total supply since 2024-01-31 |
 | `data/total_supply_daily.csv` | Daily total supply for the most recent 400 days |
 
 All amounts are in US dollars, rounded to whole dollars. `share_pct` is a percentage of total supply.
@@ -43,7 +43,7 @@ Underlying figures come from DefiLlama; please credit both.
 
 Suggested citation:
 
-> ChainHandbook, "Stablecoin Market Report", data as of 2026-12-10, https://chainhandbook.com/data/stablecoins/ (source data: DefiLlama)
+> ChainHandbook, "Stablecoin Market Report", data as of 2027-01-01, https://chainhandbook.com/data/stablecoins/ (source data: DefiLlama)
 
 ## Contact
 
